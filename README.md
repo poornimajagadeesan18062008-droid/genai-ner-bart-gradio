@@ -131,38 +131,8 @@ Thus, a Named Entity Recognition (NER) prototype was successfully developed usin
 
 
 
-### RESULT:
-Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
+<img width="569" height="311" alt="image" src="https://github.com/user-attachments/assets/87541aec-946c-4917-855d-bfb01b3edb14" />
 
 
 
 
-
-### RESULT:
-Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
-
-
-
-
-
-
-
-### RESULT:
-Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
-
-
-
-
-
-
-
-
-### RESULT:
-Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
-
-
-
-
-
-### RESULT:
-Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
