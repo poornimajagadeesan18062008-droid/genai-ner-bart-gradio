@@ -127,3 +127,42 @@ demo.launch(share=True, server_port=int(os.environ['PORT4']))
 
 ### RESULT:
 Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
+
+
+
+
+### RESULT:
+Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
+
+
+
+
+
+### RESULT:
+Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
+
+
+
+
+
+
+
+### RESULT:
+Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
+
+
+
+
+
+
+
+
+### RESULT:
+Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
+
+
+
+
+
+### RESULT:
+Thus, a Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned NLP model and deployed through the Gradio framework. The application successfully identifies entities such as Person, Organization, and Location from user-provided text through a simple interactive interface.
