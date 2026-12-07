@@ -131,7 +131,6 @@ Thus, a Named Entity Recognition (NER) prototype was successfully developed usin
 
 
 
-<img width="569" height="311" alt="image" src="https://github.com/user-attachments/assets/87541aec-946c-4917-855d-bfb01b3edb14" />
 
 
 
